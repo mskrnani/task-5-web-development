@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sravan's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 style="font-size: 50px;">My Portfolio</h1>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+  <section id="projects">
+    <h2 style="font-size: 40px;">Featured Projects</h2>
+    <div class="grid-container">
+
+        <div class="card">
+            <div class="project-card" onclick="showDetails('air-quality')">
+                <h3 style="font-size: 40px;">Air Quality Monitor</h3>
+                <p style="font-size: 20px;">Sensor-based real-time air pollution tracker. This tracker is helpful in many polluted areas to find the pollution levels
+                    in that particular area. AI analyzes the data fetched or recieved from sensor and it makes predictions on pollution and
+                    suggest some ways to reduce pollution effects.
+                </p>
+            </div>
+        </div>
+        <div class="project-card" onclick="showDetails('led-cricket')">
+            <h3 style="font-size: 40px;">LED Cricket Scoreboard</h3>
+            <p style="font-size: 20px;">Interactive LED display board specially designed for cricket and it has many inbuilt features.</p>
+        </div>
+    </div>
+</div>
+  </section>
+  <section id="about">
+    <h2 style="font-size: 40px;">About Me</h2>
+    <p style="font-size: 20px;">Networking and AI enthusiast passionate to develop innovative solutions for my betterment.</p>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
